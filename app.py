@@ -279,7 +279,11 @@ with col3:
 # NEW: win message when x is very close to 0
 if abs(st.session_state.x) < 0.1:
 
-    st.success("🎉 Solution found! x is very close to 0.")
+    st.success(
+        f"🎉 Congratulations! You found the optimum in "
+        f"{st.session_state.generation} generations. "
+        f"x = {st.session_state.x:.4f} is very close to 0!"
+    )
     st.balloons()
 
 
