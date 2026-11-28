@@ -22,6 +22,12 @@ st.info(
     "The closer x gets to 0, the better your solution."
 )
 
+st.warning(
+    "How to play: Click 'Generate Next Mutation' to try a random new x. "
+    "If its fitness is lower, it is accepted; if not, it is rejected. "
+    "Keep clicking until x is close to 0!"
+)
+
 
 # =====================================
 # 2. RANDOM INITIALIZATION
